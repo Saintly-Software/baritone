@@ -1,5 +1,9 @@
 # @saintly-software/baritone
 
+## 1.0.0-alpha.12
+
+No changes in this release.
+
 ## 1.0.0-alpha.11
 
 ### Major Changes

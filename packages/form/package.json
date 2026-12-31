@@ -1,6 +1,6 @@
 {
   "name": "@saintly-software/baritone-form",
-  "version": "1.0.0-alpha.11",
+  "version": "1.0.0-alpha.12",
   "description": "TanStack Form bindings for the Baritone design system form controls.",
   "keywords": [
     "baritone",
